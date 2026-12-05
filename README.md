@@ -32,11 +32,11 @@ A restrained, local-first desktop app, web toolkit, and browser extension suite 
 
 ![Markdown and AI to Editable Word (.docx) with Native Equations and Mermaid Diagrams](https://pathadd.com/tools/markdown2word/assets/markdown-to-word-equations-mermaid.png)
 
-> **[Visual Showcase & Downloadable Examples (.md / .docx / .pdf)](https://pathadd.com/en/tools/markdown2word/showcase.html)** — See real exports including native Word OMML equations (integrals & matrices) and high-resolution Mermaid sequence diagrams & timelines.
+> **[Visual Showcase & Downloadable Examples (.md / .docx / .pdf)](https://pathadd.com/en/tools/markdown2word/showcase.html)** · **[YouTube Video Walkthrough (58s)](https://youtu.be/TWjTlNT8H-Q)** — See real exports including native Word OMML equations (integrals & matrices) and high-resolution Mermaid sequence diagrams & timelines.
 
 ![Google Pay ECv2 Mermaid Sequence Diagram Exported to Word DOCX and PDF](https://pathadd.com/tools/markdown2word/assets/google-pay-ecv2-mermaid-word.png)
 
-- **[Markdown to Word](https://pathadd.com/en/tools/markdown2word/)**, **[AI Direct Paste to Word](https://pathadd.com/en/tools/ai2word/)** & **[Visual Showcase](https://pathadd.com/en/tools/markdown2word/showcase.html)** — Turn Markdown or pasted AI answers into real `.docx` documents with native OMML equations and crisp 3x PNG / vector PDF Mermaid diagrams (sequence diagrams, flowcharts, timelines) locally in your browser.
+- **[Markdown to Word](https://pathadd.com/en/tools/markdown2word/)**, **[AI Direct Paste to Word](https://pathadd.com/en/tools/ai2word/)**, **[Visual Showcase](https://pathadd.com/en/tools/markdown2word/showcase.html)** & **[YouTube Demo](https://youtu.be/TWjTlNT8H-Q)** — Turn Markdown or pasted AI answers into real `.docx` documents with native OMML equations and crisp 3x PNG / vector PDF Mermaid diagrams (sequence diagrams, flowcharts, timelines) locally in your browser.
 - **[Table Cleaner & Converter](https://pathadd.com/en/tools/table-convert/)** — Paste Web/Word/Excel tables or import `.xlsx`/`.docx`/`.csv`/`.md`, expand merged cells, and export clean Markdown, CSV, or `.xlsx`.
 - **[Evidence & Communication Timeline](https://pathadd.com/en/tools/evidence-timeline/)** — Organize chat/email screenshots with automatic EXIF stripping, optional local redaction, and Word/PDF export.
 - **[Pre-Open File Inspector](https://pathadd.com/en/security/file-checkup/)** & **[File Metadata Scrubber](https://pathadd.com/en/security/metadata-scrubber/)** — Magic-byte spoofing check, PDF/ZIP/Office macro static scan, and lossless EXIF/GPS/C2PA/PDF metadata removal.
@@ -48,6 +48,7 @@ A restrained, local-first desktop app, web toolkit, and browser extension suite 
 
 ## Writing & Videos
 
+- [YouTube — Markdown to Word & PDF: Native Equations & Mermaid Diagrams (EN)](https://youtu.be/TWjTlNT8H-Q)
 - [YouTube — PathAdd Desk Demo Walkthrough (EN)](https://youtu.be/bJWKA-g-aTY) · [中文版演示](https://youtu.be/FkEpyz9Pbok)
 - [Why Converting Markdown + LaTeX + Mermaid Into Real Word Docs Is Harder Than It Looks](https://dev.to/pathadd/why-converting-markdown-latex-mermaid-into-real-word-docs-is-harder-than-it-looks-5eip)
 - [How a 24-Hour Apache Pulsar Outage Turned Into a Local-First Web Toolkit](https://dev.to/pathadd/how-a-24-hour-apache-pulsar-outage-turned-into-a-local-first-web-toolkit-2j82)
