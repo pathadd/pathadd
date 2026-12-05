@@ -8,7 +8,7 @@ A restrained, local-first desktop app, web toolkit, and browser extension suite 
 
 ## Desktop App (Windows 10 / 11 · 100% Offline)
 
-![PathAdd Desk Instant Local File Search on Windows](https://pathadd.com/tools/desk/gallery/desk1-en.png)
+![PathAdd Desk Offline Video Text, Subtitle Search and Inline Playback on Windows](https://pathadd.com/tools/desk/gallery/video1-search-en.png)
 
 - **[PathAdd Desk](https://pathadd.com/en/tools/desk/)** · **[Microsoft Store (v1.0.73.0)](https://apps.microsoft.com/detail/9ngrhkndbmc9)** · `winget install 9NGRHKNDBMC9` · **[Portable ZIP (Win x64)](https://pathadd.com/shared/downloads/desk/pathadd-desk-1.0.73.0-win-x64-portable.zip)** · **[GitHub Repo](https://github.com/pathadd/pathadd-desk)**  
   A 100% offline Windows utility that combines **Everything-speed filename search** with **multi-core content search**, **offline RapidOCR**, **video text/subtitle search**, **privacy scrubbing**, and an **AES-256-GCM password vault**:
