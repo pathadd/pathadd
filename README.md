@@ -10,7 +10,7 @@ A restrained, local-first desktop app, web toolkit, and browser extension suite 
 
 ![PathAdd Desk Offline Video Text, Subtitle Search and Inline Playback on Windows](https://pathadd.com/tools/desk/gallery/video1-search-en.png)
 
-- **[PathAdd Desk](https://pathadd.com/en/tools/desk/)** · **[Microsoft Store (v1.0.73.0)](https://apps.microsoft.com/detail/9ngrhkndbmc9)** · `winget install 9NGRHKNDBMC9` · **[Portable ZIP (Win x64)](https://pathadd.com/shared/downloads/desk/pathadd-desk-1.0.73.0-win-x64-portable.zip)** · **[YouTube Demo (EN)](https://youtu.be/bJWKA-g-aTY)** · **[GitHub Repo](https://github.com/pathadd/pathadd-desk)**  
+- **[PathAdd Desk](https://pathadd.com/en/tools/desk/)** · **[Microsoft Store (v1.0.73.0)](https://apps.microsoft.com/detail/9ngrhkndbmc9)** · `winget install 9NGRHKNDBMC9` · **[Portable ZIP (Win x64)](https://pathadd.com/shared/downloads/desk/pathadd-desk-1.0.73.0-win-x64-portable.zip)** · **[YouTube (EN)](https://youtu.be/bJWKA-g-aTY)** · **[中文演示](https://youtu.be/FkEpyz9Pbok)** · **[GitHub Repo](https://github.com/pathadd/pathadd-desk)**  
   A 100% offline Windows utility that combines **Everything-speed filename search** with **multi-core content search**, **offline RapidOCR**, **video text/subtitle search**, **privacy scrubbing**, and an **AES-256-GCM password vault**:
   - **Built for Legal, Audit, Finance, HR & Insurance Claims**: Offline e-discovery and compliance review across contracts, invoices, claim photos, and scanned PDFs, plus pre-open file inspection and batch EXIF/GPS/PDF metadata scrubbing before external sharing.
   - **Built for Air-Gapped Hardware, Embedded, PLC & Manufacturing Teams**: Search scanned component datasheets (RapidOCR), PLC (`.st`/`.scl`/`.awl`/`.l5x`), FPGA/HDL (`.v`/`.sv`/`.vhd`/`.xdc`), and CNC/CAD text (`.nc`/`.gcode`/`.dxf`/`.step`) in milliseconds with ~1.5s near-real-time folder monitoring.
@@ -48,7 +48,7 @@ A restrained, local-first desktop app, web toolkit, and browser extension suite 
 
 ## Writing & Videos
 
-- [YouTube — PathAdd Desk Demo Walkthrough (EN)](https://youtu.be/bJWKA-g-aTY)
+- [YouTube — PathAdd Desk Demo Walkthrough (EN)](https://youtu.be/bJWKA-g-aTY) · [中文版演示](https://youtu.be/FkEpyz9Pbok)
 - [Why Converting Markdown + LaTeX + Mermaid Into Real Word Docs Is Harder Than It Looks](https://dev.to/pathadd/why-converting-markdown-latex-mermaid-into-real-word-docs-is-harder-than-it-looks-5eip)
 - [How a 24-Hour Apache Pulsar Outage Turned Into a Local-First Web Toolkit](https://dev.to/pathadd/how-a-24-hour-apache-pulsar-outage-turned-into-a-local-first-web-toolkit-2j82)
 - [DEV Community (@pathadd)](https://dev.to/pathadd) · [X (@pathadd)](https://x.com/pathadd)
