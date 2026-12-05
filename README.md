@@ -4,15 +4,13 @@ A restrained, local-first desktop app, web toolkit, and browser extension suite 
 
 **Zero ads. Zero tracking scripts. Zero silent uploads.**
 
-![Markdown and AI to Editable Word (.docx) with Native Equations and Mermaid Diagrams](https://pathadd.com/tools/markdown2word/assets/markdown-to-word-equations-mermaid.png)
-
-> **[Visual Showcase & Downloadable Examples (.md / .docx / .pdf)](https://pathadd.com/en/tools/markdown2word/showcase.html)** — See real exports including native Word OMML equations (integrals & matrices) and high-resolution Mermaid sequence diagrams & timelines.
-
 ---
 
 ## Desktop App (Windows 10 / 11 · 100% Offline)
 
-- **[PathAdd Desk](https://pathadd.com/en/tools/desk/)** · **[Microsoft Store (v1.0.73.0)](https://apps.microsoft.com/detail/9ngrhkndbmc9)** · `winget install 9NGRHKNDBMC9` · **[Portable ZIP (Win x64)](https://pathadd.com/shared/downloads/desk/pathadd-desk-1.0.73.0-win-x64-portable.zip)**  
+![PathAdd Desk Instant Local File Search on Windows](https://pathadd.com/tools/desk/gallery/desk1-en.png)
+
+- **[PathAdd Desk](https://pathadd.com/en/tools/desk/)** · **[Microsoft Store (v1.0.73.0)](https://apps.microsoft.com/detail/9ngrhkndbmc9)** · `winget install 9NGRHKNDBMC9` · **[Portable ZIP (Win x64)](https://pathadd.com/shared/downloads/desk/pathadd-desk-1.0.73.0-win-x64-portable.zip)** · **[GitHub Repo](https://github.com/pathadd/pathadd-desk)**  
   A 100% offline Windows utility that combines **Everything-speed filename search** with **multi-core content search**, **offline RapidOCR**, **video text/subtitle search**, **privacy scrubbing**, and an **AES-256-GCM password vault**:
   - **Built for Legal, Audit, Finance, HR & Insurance Claims**: Offline e-discovery and compliance review across contracts, invoices, claim photos, and scanned PDFs, plus pre-open file inspection and batch EXIF/GPS/PDF metadata scrubbing before external sharing.
   - **Built for Air-Gapped Hardware, Embedded, PLC & Manufacturing Teams**: Search scanned component datasheets (RapidOCR), PLC (`.st`/`.scl`/`.awl`/`.l5x`), FPGA/HDL (`.v`/`.sv`/`.vhd`/`.xdc`), and CNC/CAD text (`.nc`/`.gcode`/`.dxf`/`.step`) in milliseconds with ~1.5s near-real-time folder monitoring.
@@ -31,6 +29,10 @@ A restrained, local-first desktop app, web toolkit, and browser extension suite 
 ---
 
 ## Web Tools ([pathadd.com/en/](https://pathadd.com/en/) · [中文版](https://pathadd.com/zh/))
+
+![Markdown and AI to Editable Word (.docx) with Native Equations and Mermaid Diagrams](https://pathadd.com/tools/markdown2word/assets/markdown-to-word-equations-mermaid.png)
+
+> **[Visual Showcase & Downloadable Examples (.md / .docx / .pdf)](https://pathadd.com/en/tools/markdown2word/showcase.html)** — See real exports including native Word OMML equations (integrals & matrices) and high-resolution Mermaid sequence diagrams & timelines.
 
 ![Google Pay ECv2 Mermaid Sequence Diagram Exported to Word DOCX and PDF](https://pathadd.com/tools/markdown2word/assets/google-pay-ecv2-mermaid-word.png)
 
